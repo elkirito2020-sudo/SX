@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Denuncias</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='Style.css') }}">
+</head>
+
+<body>
+    <header>
+        <h1>Formulario de Denuncia</h1>
+    </header>
+
+    <section>
+        <article>
+        {% if mensaje %}
+        <h2>{{ mensaje }}</h2>
+        {% endif %}
+
+    <form method="POST">
+        
+        <label>Nombre completo:</label><br>
+        <input type="text" name="nombre" required><br><br>
+
+        <label>Correo electrónico:</label><br>
+        <input type="email" name="correo" required><br><br>
+
+        <label>Motivo de la denuncia:</label><br>
+        <textarea name="motivo" rows="5" required></textarea><br><br>
+
+        <button type="submit">Enviar denuncia</button>
+    </form>
+        </article>
+
+        <article>
+            <a href="{{ url_for('index') }}">Volver al inicio</a>
+        </article>
+    </section>
+
+    <footer>
+        <h1>⛧ ₊ ⊹ Mención Honorifica a los Fundadores de Sintaxxys ♱ . ⛧</h1>
+        <h2>-Salazar Bello María Fernanda (*°ヮ°*)</h2>
+        <h2>-Salvador Martínez Cristian Eduardo (•̀ - •́ )</h2>
+        <h2>-Velazquez Hernandez Andrea Jassiel (｡>\\<)</h2>
+        <h2>-Ortega Ramirez David \(^ω^\ )</h2>
+    </footer>
+</body>
+</html>

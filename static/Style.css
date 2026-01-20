@@ -1,0 +1,320 @@
+/* Estructura */
+body {
+    background-image: url(fondos/vertical3.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+header {
+    background-color: #000000;
+    border: 5px solid #8d8d8d;
+    border-radius: 70px;
+    position: relative;
+    padding: 5px;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+header h1 {
+    position: relative;
+    z-index: 1;
+}
+
+footer h1 {
+    position: relative;
+    z-index: 1;
+}
+
+section {
+    background-color: #000000;
+    background-size: cover;
+    background-position: center;
+    border: 5px solid #8d8d8d;
+    border-radius: 70px;
+    position: relative;
+    padding: 30px;
+    margin: 50px;
+}
+
+section::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+section * {
+    position: relative;
+    z-index: 1;
+}
+
+section p {
+    position: relative;
+    z-index: 1;
+}
+
+section h3 {
+    position: relative;
+    z-index: 1;
+}
+
+footer {
+    background-color: #000000;
+    background-size: cover;
+    background-position: center;
+    border: 5px solid #8d8d8d;
+    border-radius: 70px;
+    position: relative;
+    padding: -50px;
+}
+
+footer::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+footer h4 {
+    position: relative;
+    z-index: 1;
+}
+
+footer h3 {
+    position: relative;
+    z-index: 1;
+}
+
+footer h2 {
+    position: relative;
+    z-index: 1;
+}
+
+article {
+    background-image: url(fondos/calavera.jpg);
+    background-size: cover;
+    background-position: center;
+    border: 3px solid;
+    border-image: repeating-linear-gradient(
+        45deg,
+        #8d8d8d,
+        transparent 40px 50px
+    ) 30 stretch;
+    padding: 30px;
+    width: auto;
+    margin: 30px;
+}
+
+article::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+article h3 {
+    position: relative;
+    z-index: 1;
+}
+
+/* Etiquetas */
+ul {
+    list-style-position: inside;
+    background-color: #000000;
+    color: #ffffff;
+    border-image: repeating-linear-gradient(
+        45deg,
+        #ffffff,
+        transparent 40px 50px
+    ) 30 stretch;
+    padding: 40px;
+    width: auto;
+    margin: auto;
+}
+
+li {
+    color: #ffffff;
+    font-family: 'Quintessenial';
+    font-size: 30px;
+}
+
+p {
+    font-size: 20px;
+    background-color: #000000;
+    border-bottom: 5px solid;
+    border-top: 5px solid;
+    color: #ffffff;
+    border: 3px solid;
+    border-image: repeating-linear-gradient(
+        45deg,
+        #ffffff,
+        transparent 40px 50px
+    ) 30 stretch;
+    text-align: center;
+    font-family: 'Quintessential';
+    width: auto;
+    margin: auto;
+    padding: 10px;
+    position: inside;
+}
+
+label {
+    background-color: #000000;
+    border-bottom: 5px solid;
+    border-top: 5px solid;
+    color: #ffffff;
+    border: 3px solid;
+    border-image: repeating-linear-gradient(
+        45deg,
+        #ffffff,
+        transparent 40px 50px
+    ) 30 stretch;
+    text-align: center;
+    font-family: 'Quintessential';
+    font-size: 30px;
+    width: auto;
+    margin: auto;
+    padding: 10px;
+    position: inside;
+}
+
+input {
+    background-color: #000000;
+    color: #ffffff;
+    border: 5px solid;
+    border-image: repeating-linear-gradient(
+        45deg,
+        #ffffff,
+        transparent 40px 50px
+    ) 30 stretch;
+    text-align: center;
+    font-family: 'Quintessential';
+    font-size: 30px;
+    width: auto;
+    margin: auto;
+    position: inside;
+}
+
+button {
+    background-color: #000000;
+    color: #ffffff;
+    border: 5px solid;
+    border-image: repeating-linear-gradient(
+        45deg,
+        #ffffff,
+        transparent 40px 50px
+    ) 30 stretch;
+    text-align: center;
+    font-family: 'Quintessential';
+    font-size: 30px;
+    width: auto;
+    margin: auto;
+    position: inside;
+}
+
+h2 {
+    font-size: 40px;
+    color: #ffffff;
+    text-align: center;
+    font-family: 'Song of coronos';
+}
+
+h1 {
+    font-size: 60px;
+    color: #ffffff;
+    text-align: center;
+    font-family: 'Song of coronos';
+}
+
+a {
+    text-align: center;
+    font-family: 'Kings';
+    color: rgb(255, 255, 255);
+}
+
+li a {
+    color: #ffffff;
+    font-family: 'Kings';
+    font-size: 30px;
+}
+
+textarea {
+    background-color: #000000;
+    color: #ffffff;
+    border: 5px solid;
+    border-image: repeating-linear-gradient(
+        45deg,
+        #ffffff,
+        transparent 40px 50px
+    ) 30 stretch;
+    text-align: center;
+    font-family: 'Quintessential';
+    font-size: 30px;
+    width: auto;
+    margin: auto;
+    position: inside;
+}
+
+article a {
+    color: #ffffff;
+    font-family: 'Kings';
+    font-size: 30px;
+}
+
+/* Clases */
+.normal {
+    font-style: normal;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.oblique {
+    font-style: oblique;
+}
+
+.contenedor p {
+    margin: auto;
+    width: auto;
+}
+
+.parejo {
+    padding: 0%;
+    border: none;
+    background-color: #34a8b9;
+    color: #253838;
+}
+
+.centro {
+    text-align: center;
+}
+
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.multiline {
+    white-space: pre-line;
+}
+
+.none {
+    list-style: none;
+}
+
+.hortizontal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
